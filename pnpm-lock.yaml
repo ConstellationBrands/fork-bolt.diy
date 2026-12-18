@@ -355,7 +355,7 @@ importers:
         version: 10.0.5(react@18.3.1)
       vite-plugin-node-polyfills:
         specifier: ^0.22.0
-        version: 0.22.0(rollup@4.45.1)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))
+        version: 0.22.0(rollup@4.45.1)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))
       zod:
         specifier: ^3.24.1
         version: 3.25.76
@@ -380,7 +380,7 @@ importers:
         version: 2.0.0
       '@remix-run/dev':
         specifier: ^2.15.2
-        version: 2.16.8(@remix-run/react@2.16.8(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.8.3))(@remix-run/serve@2.16.8(typescript@5.8.3))(@types/node@24.1.0)(sass-embedded@1.89.2)(typescript@5.8.3)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))(wrangler@4.44.0(@cloudflare/workers-types@4.20251014.0))
+        version: 2.16.8(@remix-run/react@2.16.8(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.8.3))(@remix-run/serve@2.16.8(typescript@5.8.3))(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(typescript@5.8.3)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))(wrangler@4.44.0(@cloudflare/workers-types@4.20251014.0))(yaml@2.8.0)
       '@remix-run/serve':
         specifier: ^2.15.2
         version: 2.16.8(typescript@5.8.3)
@@ -419,7 +419,7 @@ importers:
         version: 1.8.8
       '@vitejs/plugin-react':
         specifier: ^4.3.4
-        version: 4.7.0(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))
+        version: 4.7.0(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))
       concurrently:
         specifier: ^8.2.2
         version: 8.2.2
@@ -479,19 +479,19 @@ importers:
         version: 11.0.5
       unocss:
         specifier: ^0.61.9
-        version: 0.61.9(postcss@8.5.6)(rollup@4.45.1)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))
+        version: 0.61.9(postcss@8.5.6)(rollup@4.45.1)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))
       vite:
-        specifier: ^5.4.11
-        version: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+        specifier: ^6.4.6
+        version: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
       vite-plugin-copy:
         specifier: ^0.1.6
         version: 0.1.6
       vite-plugin-optimize-css-modules:
         specifier: ^1.1.0
-        version: 1.2.0(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))
+        version: 1.2.0(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))
       vite-tsconfig-paths:
         specifier: ^4.3.2
-        version: 4.3.2(typescript@5.8.3)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))
+        version: 4.3.2(typescript@5.8.3)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))
       vitest:
         specifier: ^2.1.7
         version: 2.1.9(@types/node@24.1.0)(jsdom@26.1.0)(sass-embedded@1.89.2)
@@ -5292,6 +5292,15 @@ packages:
   fd-slicer@1.1.0:
     resolution: {integrity: sha512-cE1qsB/VwyQozZ+q1dGxR8LBYNZeofhEdUNGSMbQD3Gw2lAzX9Zb3uIU6Ebc/Fmyjo9AWWfnn0AUCHqtevs/8g==}
 
+  fdir@6.5.0:
+    resolution: {integrity: sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==}
+    engines: {node: '>=12.0.0'}
+    peerDependencies:
+      picomatch: ^3 || ^4
+    peerDependenciesMeta:
+      picomatch:
+        optional: true
+
   fetch-blob@3.2.0:
     resolution: {integrity: sha512-7yAQpD2UMJzLi1Dqv7qFYnPbaPx7ZfFK6PiIxQ4PfkGPyNyl2Ugx+a/umUonmKqjhM4DnfbMvdX6otXq83soQQ==}
     engines: {node: ^12.20 || >= 14.13}
@@ -6894,6 +6903,10 @@ packages:
     resolution: {integrity: sha512-5gTmgEY/sqK6gFXLIsQNH19lWb4ebPDLA4SdLP7dsWkIXHWlG66oPuVvXSGFPppYZz8ZDZq0dYYrbHfBCVUb1Q==}
     engines: {node: '>=12'}
 
+  picomatch@4.0.7:
+    resolution: {integrity: sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==}
+    engines: {node: '>=12'}
+
   pidtree@0.6.0:
     resolution: {integrity: sha512-eG2dWTVw5bzqGRztnHExczNxt5VGsE6OwTeCG3fdUf9KBsZzO3R5OIIIzWR+iZA0NtZ+RDVdaoE2dK1cn6jH4g==}
     engines: {node: '>=0.10'}
@@ -8015,6 +8028,10 @@ packages:
   tinyexec@1.0.1:
     resolution: {integrity: sha512-5uC6DDlmeqiOwCPmK9jMSdOuZTh8bU39Ys6yidB+UTt5hfZUPGAypSgFRiEp+jbi9qH40BLDvy85jIU88wKSqw==}
 
+  tinyglobby@0.2.17:
+    resolution: {integrity: sha512-wXR/dYpcqKmfWpEdZjiKJOwCNFndD0DMnrW/cYjVGttEkBfVgcLFHoNrlj47mjOVic9yyNu65alsgF4NQyTa2g==}
+    engines: {node: '>=12.0.0'}
+
   tinypool@1.1.1:
     resolution: {integrity: sha512-Zba82s87IFq9A9XmjiX5uZA/ARWDrB03OHlq+Vw1fSdt0I+4/Kutwy8BP4Y/y/aORMo61FQ0vIb5j44vSo5Pkg==}
     engines: {node: ^18.0.0 || >=20.0.0}
@@ -8454,6 +8471,46 @@ packages:
       sugarss:
         optional: true
       terser:
+        optional: true
+
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
+    engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
+    hasBin: true
+    peerDependencies:
+      '@types/node': ^18.0.0 || ^20.0.0 || >=22.0.0
+      jiti: '>=1.21.0'
+      less: '*'
+      lightningcss: ^1.21.0
+      sass: '*'
+      sass-embedded: '*'
+      stylus: '*'
+      sugarss: '*'
+      terser: ^5.16.0
+      tsx: ^4.8.1
+      yaml: ^2.4.2
+    peerDependenciesMeta:
+      '@types/node':
+        optional: true
+      jiti:
+        optional: true
+      less:
+        optional: true
+      lightningcss:
+        optional: true
+      sass:
+        optional: true
+      sass-embedded:
+        optional: true
+      stylus:
+        optional: true
+      sugarss:
+        optional: true
+      terser:
+        optional: true
+      tsx:
+        optional: true
+      yaml:
         optional: true
 
   vitest@2.1.9:
@@ -11653,7 +11710,7 @@ snapshots:
     optionalDependencies:
       typescript: 5.8.3
 
-  '@remix-run/dev@2.16.8(@remix-run/react@2.16.8(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.8.3))(@remix-run/serve@2.16.8(typescript@5.8.3))(@types/node@24.1.0)(sass-embedded@1.89.2)(typescript@5.8.3)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))(wrangler@4.44.0(@cloudflare/workers-types@4.20251014.0))':
+  '@remix-run/dev@2.16.8(@remix-run/react@2.16.8(react-dom@18.3.1(react@18.3.1))(react@18.3.1)(typescript@5.8.3))(@remix-run/serve@2.16.8(typescript@5.8.3))(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(typescript@5.8.3)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))(wrangler@4.44.0(@cloudflare/workers-types@4.20251014.0))(yaml@2.8.0)':
     dependencies:
       '@babel/core': 7.28.0
       '@babel/generator': 7.28.0
@@ -11710,18 +11767,19 @@ snapshots:
       tar-fs: 2.1.3
       tsconfig-paths: 4.2.0
       valibot: 0.41.0(typescript@5.8.3)
-      vite-node: 3.2.4(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite-node: 3.2.4(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
       ws: 7.5.10
     optionalDependencies:
       '@remix-run/serve': 2.16.8(typescript@5.8.3)
       typescript: 5.8.3
-      vite: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
       wrangler: 4.44.0(@cloudflare/workers-types@4.20251014.0)
     transitivePeerDependencies:
       - '@types/node'
       - babel-plugin-macros
       - bluebird
       - bufferutil
+      - jiti
       - less
       - lightningcss
       - sass
@@ -11731,7 +11789,9 @@ snapshots:
       - supports-color
       - terser
       - ts-node
+      - tsx
       - utf-8-validate
+      - yaml
 
   '@remix-run/express@2.16.8(express@4.21.2)(typescript@5.8.3)':
     dependencies:
@@ -12895,13 +12955,13 @@ snapshots:
 
   '@ungap/structured-clone@1.3.0': {}
 
-  '@unocss/astro@0.61.9(rollup@4.45.1)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))':
+  '@unocss/astro@0.61.9(rollup@4.45.1)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))':
     dependencies:
       '@unocss/core': 0.61.9
       '@unocss/reset': 0.61.9
-      '@unocss/vite': 0.61.9(rollup@4.45.1)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))
+      '@unocss/vite': 0.61.9(rollup@4.45.1)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))
     optionalDependencies:
-      vite: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
     transitivePeerDependencies:
       - rollup
       - supports-color
@@ -13038,7 +13098,7 @@ snapshots:
     dependencies:
       '@unocss/core': 0.61.9
 
-  '@unocss/vite@0.61.9(rollup@4.45.1)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))':
+  '@unocss/vite@0.61.9(rollup@4.45.1)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@rollup/pluginutils': 5.2.0(rollup@4.45.1)
@@ -13050,7 +13110,7 @@ snapshots:
       chokidar: 3.6.0
       fast-glob: 3.3.3
       magic-string: 0.30.17
-      vite: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
     transitivePeerDependencies:
       - rollup
       - supports-color
@@ -13107,7 +13167,7 @@ snapshots:
 
   '@vanilla-extract/private@1.0.9': {}
 
-  '@vitejs/plugin-react@4.7.0(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))':
+  '@vitejs/plugin-react@4.7.0(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))':
     dependencies:
       '@babel/core': 7.28.0
       '@babel/plugin-transform-react-jsx-self': 7.27.1(@babel/core@7.28.0)
@@ -13115,7 +13175,7 @@ snapshots:
       '@rolldown/pluginutils': 1.0.0-beta.27
       '@types/babel__core': 7.20.5
       react-refresh: 0.17.0
-      vite: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
     transitivePeerDependencies:
       - supports-color
 
@@ -14790,6 +14850,14 @@ snapshots:
   fd-slicer@1.1.0:
     dependencies:
       pend: 1.2.0
+
+  fdir@6.5.0(picomatch@4.0.3):
+    optionalDependencies:
+      picomatch: 4.0.3
+
+  fdir@6.5.0(picomatch@4.0.7):
+    optionalDependencies:
+      picomatch: 4.0.7
 
   fetch-blob@3.2.0:
     dependencies:
@@ -16929,6 +16997,8 @@ snapshots:
 
   picomatch@4.0.3: {}
 
+  picomatch@4.0.7: {}
+
   pidtree@0.6.0: {}
 
   pify@4.0.1: {}
@@ -18156,6 +18226,11 @@ snapshots:
 
   tinyexec@1.0.1: {}
 
+  tinyglobby@0.2.17:
+    dependencies:
+      fdir: 6.5.0(picomatch@4.0.7)
+      picomatch: 4.0.7
+
   tinypool@1.1.1: {}
 
   tinyrainbow@1.2.0: {}
@@ -18404,9 +18479,9 @@ snapshots:
 
   universalify@2.0.1: {}
 
-  unocss@0.61.9(postcss@8.5.6)(rollup@4.45.1)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)):
+  unocss@0.61.9(postcss@8.5.6)(rollup@4.45.1)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)):
     dependencies:
-      '@unocss/astro': 0.61.9(rollup@4.45.1)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))
+      '@unocss/astro': 0.61.9(rollup@4.45.1)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))
       '@unocss/cli': 0.61.9(rollup@4.45.1)
       '@unocss/core': 0.61.9
       '@unocss/extractor-arbitrary-variants': 0.61.9
@@ -18425,9 +18500,9 @@ snapshots:
       '@unocss/transformer-compile-class': 0.61.9
       '@unocss/transformer-directives': 0.61.9
       '@unocss/transformer-variant-group': 0.61.9
-      '@unocss/vite': 0.61.9(rollup@4.45.1)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2))
+      '@unocss/vite': 0.61.9(rollup@4.45.1)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0))
     optionalDependencies:
-      vite: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
     transitivePeerDependencies:
       - postcss
       - rollup
@@ -18592,15 +18667,16 @@ snapshots:
       - supports-color
       - terser
 
-  vite-node@3.2.4(@types/node@24.1.0)(sass-embedded@1.89.2):
+  vite-node@3.2.4(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0):
     dependencies:
       cac: 6.7.14
       debug: 4.4.1
       es-module-lexer: 1.7.0
       pathe: 2.0.3
-      vite: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
     transitivePeerDependencies:
       - '@types/node'
+      - jiti
       - less
       - lightningcss
       - sass
@@ -18609,30 +18685,32 @@ snapshots:
       - sugarss
       - supports-color
       - terser
+      - tsx
+      - yaml
 
   vite-plugin-copy@0.1.6:
     dependencies:
       fast-glob: 3.3.3
 
-  vite-plugin-node-polyfills@0.22.0(rollup@4.45.1)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)):
+  vite-plugin-node-polyfills@0.22.0(rollup@4.45.1)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)):
     dependencies:
       '@rollup/plugin-inject': 5.0.5(rollup@4.45.1)
       node-stdlib-browser: 1.3.1
-      vite: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
     transitivePeerDependencies:
       - rollup
 
-  vite-plugin-optimize-css-modules@1.2.0(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)):
+  vite-plugin-optimize-css-modules@1.2.0(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)):
     dependencies:
-      vite: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
 
-  vite-tsconfig-paths@4.3.2(typescript@5.8.3)(vite@5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)):
+  vite-tsconfig-paths@4.3.2(typescript@5.8.3)(vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)):
     dependencies:
       debug: 4.4.1
       globrex: 0.1.2
       tsconfck: 3.1.6(typescript@5.8.3)
     optionalDependencies:
-      vite: 5.4.19(@types/node@24.1.0)(sass-embedded@1.89.2)
+      vite: 6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0)
     transitivePeerDependencies:
       - supports-color
       - typescript
@@ -18646,6 +18724,22 @@ snapshots:
       '@types/node': 24.1.0
       fsevents: 2.3.3
       sass-embedded: 1.89.2
+
+  vite@6.4.6(@types/node@24.1.0)(jiti@1.21.7)(sass-embedded@1.89.2)(tsx@4.20.3)(yaml@2.8.0):
+    dependencies:
+      esbuild: 0.25.12
+      fdir: 6.5.0(picomatch@4.0.3)
+      picomatch: 4.0.3
+      postcss: 8.5.6
+      rollup: 4.45.1
+      tinyglobby: 0.2.17
+    optionalDependencies:
+      '@types/node': 24.1.0
+      fsevents: 2.3.3
+      jiti: 1.21.7
+      sass-embedded: 1.89.2
+      tsx: 4.20.3
+      yaml: 2.8.0
 
   vitest@2.1.9(@types/node@24.1.0)(jsdom@26.1.0)(sass-embedded@1.89.2):
     dependencies:
